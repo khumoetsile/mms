@@ -13,6 +13,7 @@ Open http://localhost:4200.
 
 npm run build
 
-The deployable static website is in dist/mms/browser.
+The deployable static website is in dist.
 
 The enquiry form opens the visitor's email application; it does not send or store submissions. Company content is based on the supplied brief and https://mms.co.bw/. The official website links to https://www.facebook.com/MMSptyltd; Facebook blocked automated access during research.
+
